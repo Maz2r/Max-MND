@@ -14,6 +14,16 @@ Desktop.ini
 /dist/
 /out/
 
+# C++ build artifacts
+*.o
+*.obj
+*.exe
+mnd_bench
+main_test_approx
+
+# Empty directory placeholders
+.gitkeep
+
 # Local environment files and shareable templates
 .env
 .env.*
