@@ -12,3 +12,4 @@ The Range Counting Oracle (RCO) is a data structure, such as range trees, for ac
 In this project, the RCO is used as the main primitive to support sublinear geometric algorithms by enabling hierarchical space decomposition basend only on rectangle counting queries.
 
 ## How to run(On Mac)
+We use brew to install the requirements.
